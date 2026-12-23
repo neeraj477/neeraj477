@@ -12,7 +12,7 @@
   <a href="https://instagram.com/neeraj_mahajan.169"><img src="./art/btn-instagram.svg" height="42" alt="Instagram"></a>
 </p>
 
-I'm an Electronics & Communication student at BIT Mesra who builds full-stack apps and AI tools, and sends fixes to the open-source projects I use.
+I'm an Electronics & Communication student at BIT Mesra who builds full-stack apps and AI tools, and contributes fixes to open-source projects.
 
 <p align="center">
   <picture>
@@ -33,6 +33,8 @@ I'm an Electronics & Communication student at BIT Mesra who builds full-stack ap
 </p>
 
 **Try them live:** [TurtleBot3 Dashboard](https://turtlebot3-dashboard.vercel.app) · [Finger Control Dragon](https://neeraj477.github.io/Finger_Control_Dragon/) · [Secret Santa demo video](https://youtu.be/VkE9xuhnvT0)
+
+Tripmate and Secret Santa, Sorted are team projects.
 
 ## Open source
 
