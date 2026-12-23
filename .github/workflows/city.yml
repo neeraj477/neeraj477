@@ -1,0 +1,28 @@
+name: Redraw contribution city
+
+on:
+  schedule:
+    - cron: "17 19 * * *" # 00:47 in India
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the city from this year's contributions
+        run: python3 scripts/city.py "$GITHUB_REPOSITORY_OWNER"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit if it changed
+        run: |
+          git add art
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Redraw contribution city"
+          git push
