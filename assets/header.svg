@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 200" width="854" height="200" role="img" aria-label="Neeraj Mahajan, Software Developer, AI/ML and Full-Stack">
-<defs><linearGradient id="g"><stop offset="0" stop-color="#029a9a"/><stop offset="1" stop-color="#a606ab"/></linearGradient></defs>
-<style>.t{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#fff;text-anchor:middle}.n{font-size:70px;font-weight:700;animation:k 4s ease-in-out infinite}@keyframes k{40%{opacity:1}50%{opacity:.55}60%{opacity:1}}</style>
-<path fill="url(#g)" opacity=".4" d="M0 0H854V150Q640.5 200 427 165T0 175Z"><animate attributeName="d" dur="20s" repeatCount="indefinite" values="M0 0H854V150Q640.5 200 427 165T0 175Z;M0 0H854V175Q640.5 150 427 175T0 150Z;M0 0H854V150Q640.5 200 427 165T0 175Z"/></path>
-<path fill="url(#g)" opacity=".75" d="M0 0H854V165Q640.5 140 427 160T0 150Z"><animate attributeName="d" dur="20s" repeatCount="indefinite" values="M0 0H854V165Q640.5 140 427 160T0 150Z;M0 0H854V145Q640.5 185 427 155T0 170Z;M0 0H854V165Q640.5 140 427 160T0 150Z"/></path>
-<text class="t n" x="427" y="92">Neeraj Mahajan</text><text class="t" x="427" y="126" font-size="18">Software Developer | AI/ML &amp; Full-Stack</text></svg>
