@@ -43,7 +43,7 @@ Pull requests that maintainers reviewed and merged:
 | | Project | What I changed |
 |:-:|:--|:--|
 | <img src="https://github.com/JuliaLang.png?size=48" width="24" alt=""> | [**Julia**](https://github.com/JuliaLang/julia) | Allow quotes right before the closing delimiter of multiline TOML strings [#65953](https://github.com/JuliaLang/julia/pull/65953) |
-| <img src="https://github.com/OWASP.png?size=48" width="24" alt=""> | [**OWASP Nest**](https://github.com/OWASP/Nest) | Match social link labels by hostname [#6229](https://github.com/OWASP/Nest/pull/6229) |
+| <img src="https://github.com/OWASP.png?size=48" width="24" alt=""> | [**OWASP Nest**](https://github.com/OWASP/Nest) | Fix deprecation warnings in the S3 lifecycle unit tests [#6230](https://github.com/OWASP/Nest/pull/6230)<br>Match social link labels by hostname [#6229](https://github.com/OWASP/Nest/pull/6229) |
 | <img src="https://github.com/OWASP.png?size=48" width="24" alt=""> | [**OWASP legacy2mcp**](https://github.com/OWASP/legacy2mcp) | Detect Amazon SES, Postmark and Mailgun sends in Python [#330](https://github.com/OWASP/legacy2mcp/pull/330) |
 | <img src="https://github.com/apache.png?size=48" width="24" alt=""> | [**Apache Maven parent**](https://github.com/apache/maven-apache-parent) | Add the Reproducible Builds badge [#636](https://github.com/apache/maven-apache-parent/pull/636)<br>Point the announce mailing list archive at <code>lists.apache.org</code> [#633](https://github.com/apache/maven-apache-parent/pull/633) |
 | <img src="https://github.com/S3DFX-CYBER.png?size=48" width="24" alt=""> | [**FindMyGSoC**](https://github.com/S3DFX-CYBER/FindMyGSoC) | Add favicon support [#1008](https://github.com/S3DFX-CYBER/FindMyGSoC/pull/1008) |
