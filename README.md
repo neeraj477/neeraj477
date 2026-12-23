@@ -196,7 +196,7 @@ Full list: [my merged pull requests](https://github.com/pulls?q=is%3Apr+author%3
 
 <!-- ─────────────────────── FOOTER ─────────────────────── -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
+  <img src="./assets/footer.svg" alt="" width="100%" />
   
   <sub>⭐ <em>From <a href="https://github.com/neeraj477">Neeraj Mahajan</a> — thanks for scrolling!</em></sub>
 </div>
