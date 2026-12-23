@@ -82,7 +82,7 @@ def city(data, W, H, weeks, sx, sy, ox, oy, loop_pts, front_y, mobile, name):
         label = f"{c} contribution{'s' * (c != 1)} on {d.day} {d:%B %Y}"
         towers += f'<g class="tw" style="animation-delay:{(w / weeks) * 1.1:.2f}s"><title>{label}</title>{s}</g>'
     defs, body = dragon(loop_pts, speed=84, size=.95, segs=34, uid="d", start=.05)
-    stars = "".join(f'<circle cx="{(i * 197 + 31) % W}" cy="{(i * 83 + 17) % int(H * .62)}" r="{(.7, 1, 1.3)[i % 3]}"/>' for i in range(W // 12))
+    stars = "".join(f'<circle cx="{(i * 197 + 31) % W}" cy="{(150 if mobile else 92) + (i * 83 + 17) % int(H * .5)}" r="{(.7, 1, 1.3)[i % 3]}"/>' for i in range(W // 12))
 
     best = max(range(len(all_counts)), key=lambda i: all_counts[i])
     stats = [(sum(all_counts), "contributions in a year"), (data["merged"], "merged pull requests"),
