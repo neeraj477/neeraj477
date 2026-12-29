@@ -161,12 +161,8 @@ def main(user, merged, opened, get_avatar=avatar):
     for f in OUT.glob("*.svg"):
         if f.name not in made: f.unlink()
 
-    items = []
-    for g in groups:
-        items += [f"- **{p['repository']['nameWithOwner']}** [#{p['number']}]({p['url']}) "
-                  + re.sub(r"([\\`*_\[\]<>|~@#])", r"\\\1", p["title"]) for p in sorted(g, key=lambda p: p["mergedAt"], reverse=True)]
-    block = ("<!-- oss:start (rewritten nightly by scripts/opensource.py) -->\n<p align=\"center\">\n" + "\n".join(md) + "\n</p>\n\n"
-             f"<details>\n<summary>All {len(merged)} merged pull requests</summary>\n\n" + "\n".join(items) + "\n\n</details>\n<!-- oss:end -->")
+    block = ("<!-- oss:start (rewritten nightly by scripts/opensource.py) -->\n<p align=\"center\">\n" + "\n".join(md)
+             + "\n</p>\n<!-- oss:end -->")
     readme = ROOT / "README.md"
     text = readme.read_text()
     new, n = re.subn(r"<!-- oss:start.*?<!-- oss:end -->", lambda _: block, text, flags=re.S)
