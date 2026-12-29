@@ -110,22 +110,6 @@ def row(prs, i, n, img, mobile):
     return frame(W, H, col, i, label, pic + title + pr + end, defs=clip)
 
 
-def header(merged, review, repos, mobile):
-    W, H = (480, 96) if mobile else (880, 70)
-    stats = f"{merged} merged · {review} in review · {repos} repos"
-    if mobile:
-        loop_pts = [(300, 34), (360, 20), (420, 34), (455, 52), (420, 66), (360, 50), (300, 56), (265, 46)]
-    else:
-        loop_pts = [(330, 44), (400, 20), (470, 42), (540, 24), (590, 36), (545, 54), (470, 26), (400, 52), (330, 24), (290, 34)]
-    defs, body = dragon(loop_pts, speed=62, size=.52, segs=26, uid="h", start=.1)
-    text = (f'<text class="d" x="24" y="{43 if mobile else 44}" font-size="{24 if mobile else 23}" fill="{TEXT}">Open source</text>'
-            + (f'<text class="m" x="24" y="74" font-size="14.5" fill="#b9c4d8">{stats}</text>' if mobile else
-               f'<text class="m" x="856" y="40" font-size="13" text-anchor="end" fill="#b9c4d8">{stats}</text>'))
-    grad = f'<linearGradient id="u"><stop stop-color="{TEAL}"/><stop offset=".5" stop-color="{VIOLET}"/><stop offset="1" stop-color="{MAGENTA}"/></linearGradient>'
-    bar = f'<rect y="{H - 2.5}" width="{W}" height="2.5" fill="url(#u)"/>'
-    return frame(W, H, TEAL, 0, f"Open source: {stats}", body + text + bar, defs=defs + grad, strong=True)
-
-
 def review_row(groups, total, i, mobile):
     W, H = (480, 92) if mobile else (880, 58)
     col, hi = MAGENTA, mix(MAGENTA, "#ffffff", .3)
@@ -165,8 +149,6 @@ def main(user, merged, opened, get_avatar=avatar):
 
     pulls = lambda q: "https://github.com/search?type=pullrequests&q=" + urllib.parse.quote_plus(f"is:pr author:{user} {q}")
     rows = groups[:MAX_ROWS]
-    add("0-header", f"Open source: {len(merged)} merged, {len(opened)} in review, {len(groups)} repos", pulls("is:merged"),
-        lambda m: header(len(merged), len(opened), len(groups), m))
     for i, g in enumerate(rows):
         r = g[0]["repository"]; img = get_avatar(r["owner"]["avatarUrl"])
         add(re.sub(r"[^a-z0-9]+", "-", r["nameWithOwner"].lower()).strip("-"),
