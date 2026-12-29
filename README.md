@@ -36,6 +36,7 @@ I'm an Electronics & Communication student at BIT Mesra who builds full-stack ap
 
 Tripmate and Secret Santa, Sorted are team projects.
 
+<!-- oss:start -->
 ## Open source
 
 Pull requests that maintainers reviewed and merged:
@@ -50,6 +51,7 @@ Pull requests that maintainers reviewed and merged:
 | <img src="https://github.com/komalharshita.png?size=48" width="24" alt=""> | [**DevPath**](https://github.com/komalharshita/DevPath) | Add a hover effect to skill chips [#1153](https://github.com/komalharshita/DevPath/pull/1153) |
 
 [See every merged pull request](https://github.com/pulls?q=is%3Apr+author%3Aneeraj477+is%3Amerged)
+<!-- oss:end -->
 
 ## Tech I use
 
