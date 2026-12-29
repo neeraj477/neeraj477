@@ -36,9 +36,12 @@ I'm an Electronics & Communication student at BIT Mesra who builds full-stack ap
 
 Tripmate and Secret Santa, Sorted are team projects.
 
+## Open source
+
+Pull requests that maintainers reviewed and merged:
+
 <!-- oss:start (rewritten nightly by scripts/opensource.py) -->
 <p align="center">
-  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+author%3Aneeraj477+is%3Amerged"><picture><source media="(max-width: 600px)" srcset="./art/oss/0-header-mobile.svg"><img src="./art/oss/0-header.svg" width="100%" alt="Open source: 20 merged, 35 in review, 11 repos"></picture></a>
   <a href="https://github.com/OWASP/legacy2mcp/pulls?q=is%3Apr+author%3Aneeraj477+is%3Amerged"><picture><source media="(max-width: 600px)" srcset="./art/oss/owasp-legacy2mcp-mobile.svg"><img src="./art/oss/owasp-legacy2mcp.svg" width="100%" alt="OWASP/legacy2mcp: 6 merged pull requests"></picture></a>
   <a href="https://github.com/apache/maven-apache-parent/pulls?q=is%3Apr+author%3Aneeraj477+is%3Amerged"><picture><source media="(max-width: 600px)" srcset="./art/oss/apache-maven-apache-parent-mobile.svg"><img src="./art/oss/apache-maven-apache-parent.svg" width="100%" alt="apache/maven-apache-parent: 4 merged pull requests"></picture></a>
   <a href="https://github.com/OWASP/Nest/pulls?q=is%3Apr+author%3Aneeraj477+is%3Amerged"><picture><source media="(max-width: 600px)" srcset="./art/oss/owasp-nest-mobile.svg"><img src="./art/oss/owasp-nest.svg" width="100%" alt="OWASP/Nest: 2 merged pull requests"></picture></a>
