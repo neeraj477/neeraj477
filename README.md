@@ -56,7 +56,7 @@ Pull requests that maintainers reviewed and merged:
   <a href="https://github.com/S3DFX-CYBER/FindMyGSoC/pulls?q=is%3Apr+author%3Aneeraj477+is%3Amerged"><picture><source media="(max-width: 600px)" srcset="./art/oss/s3dfx-cyber-findmygsoc-mobile.svg"><img src="./art/oss/s3dfx-cyber-findmygsoc.svg" width="100%" alt="S3DFX-CYBER/FindMyGSoC: 1 merged pull request"></picture></a>
   <a href="https://github.com/OpenAstronomy/openastronomy.github.io/pulls?q=is%3Apr+author%3Aneeraj477+is%3Amerged"><picture><source media="(max-width: 600px)" srcset="./art/oss/openastronomy-openastronomy-github-io-mobile.svg"><img src="./art/oss/openastronomy-openastronomy-github-io.svg" width="100%" alt="OpenAstronomy/openastronomy.github.io: 1 merged pull request"></picture></a>
   <a href="https://github.com/komalharshita/DevPath/pulls?q=is%3Apr+author%3Aneeraj477+is%3Amerged"><picture><source media="(max-width: 600px)" srcset="./art/oss/komalharshita-devpath-mobile.svg"><img src="./art/oss/komalharshita-devpath.svg" width="100%" alt="komalharshita/DevPath: 1 merged pull request"></picture></a>
-  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+author%3Aneeraj477+is%3Aopen"><picture><source media="(max-width: 600px)" srcset="./art/oss/9-review-mobile.svg"><img src="./art/oss/9-review.svg" width="100%" alt="64 more pull requests in review"></picture></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+author%3Aneeraj477+is%3Aopen"><picture><source media="(max-width: 600px)" srcset="./art/oss/9-review-mobile.svg"><img src="./art/oss/9-review.svg" width="100%" alt="63 more pull requests in review"></picture></a>
 </p>
 <!-- oss:end -->
 
