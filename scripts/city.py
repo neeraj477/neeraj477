@@ -57,9 +57,12 @@ def city(data, W, H, weeks, sx, sy, ox, oy, loop_pts, front_y, mobile, name):
     for w, r, d, c in sorted(cells, key=lambda q: (q[0] + q[1], q[0])):
         A, B, C, D = iso(w + g, r + g), iso(w + 1 - g, r + g), iso(w + 1 - g, r + 1 - g), iso(w + g, r + 1 - g)
         floor += "M" + "L".join("%.1f %.1f" % p for p in (A, B, C, D)) + "Z"
-        if r == 6 and d.day <= 7 and w < weeks - 1:
+        if d.day == 1:                                    # the week a month starts in, the current one included
             x, y = iso(w, 7.9)
-            months += f'<text class="m" x="{x:.0f}" y="{y+8:.0f}" text-anchor="end">{d:%b}</text>'
+            new_year = d.month == 1 and x > 80
+            x = max(x, 36)                                # keep the first label inside the card
+            months += (f'<text class="m" x="{x:.0f}" y="{y+8:.0f}" text-anchor="end"'
+                       + (f' fill="{GOLD}">{d:%b %Y}' if new_year else f'>{d:%b}') + '</text>')
         if not c: continue
         t = (c / top) ** .5
         h = 10 + (H * .27) * t
@@ -102,6 +105,8 @@ def city(data, W, H, weeks, sx, sy, ox, oy, loop_pts, front_y, mobile, name):
         bars += f'<rect x="{x:.1f}" y="{by}" width="{seg:.1f}" height="9" fill="{col}"/>'; x += seg
         cx, cy = bx + (i % (2 if mobile else 3)) * (bw / (2 if mobile else 3)), by + 31 + (i // (2 if mobile else 3)) * 21
         lg += f'<circle cx="{cx + 4:.0f}" cy="{cy - 4}" r="4" fill="{col}"/><text class="s" x="{cx + 14:.0f}" y="{cy}" font-size="{13 if not mobile else 14}" fill="#b9c4d8">{k} {100 * v / total:.0f}%</text>'
+    span = f"{cells[0][2].day} {cells[0][2]:%b %Y} to {cells[-1][2].day} {cells[-1][2]:%b %Y}"
+    lg += f'<text class="m" x="{W - 26}" y="{by - 16 if mobile else H - 24}" font-size="{13 if mobile else 12}" text-anchor="end" fill="{MUTED}">{span}</text>'
     alt = f"City of contributions: {stats[0][0]} in the last year, {stats[1][0]} merged pull requests, {stats[2][0]} day streak"
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{alt}"><style>{font_css("dms")}
 .tw{{transform-box:fill-box;transform-origin:50% 100%;animation:up .9s cubic-bezier(.2,.9,.3,1.15) backwards}}@keyframes up{{from{{transform:scaleY(.02)}}}}@media(prefers-reduced-motion:reduce){{.tw{{animation:none}}}}</style>
