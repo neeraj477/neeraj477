@@ -73,7 +73,7 @@ Pull requests that maintainers reviewed and merged:
 
 ## My year on GitHub
 
-Every building is a day I contributed, and taller means busier. [A small script](./scripts/city.py) redraws the city every night.
+Every building is a day I contributed in the last 12 months, and taller means busier. [A small script](./scripts/city.py) redraws the city every night.
 
 <p align="center">
   <picture>
